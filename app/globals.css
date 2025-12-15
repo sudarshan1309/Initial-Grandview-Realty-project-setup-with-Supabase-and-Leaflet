@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* PASTE ALL YOUR EXISTING CSS HERE BELOW */
+
+.map-marker {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+    border: 3px solid white;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+.map-marker-sale { background-color: #C5292D; }
+.map-marker-rental { background-color: #38A169; }
+.map-marker-lot { background-color: #4C51BF; }
+.map-marker-commercial { background-color: #DD6B20; }
